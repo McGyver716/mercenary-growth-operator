@@ -1,0 +1,79 @@
+# Core dependencies
+asyncio
+aiohttp>=3.8.0
+aiofiles>=23.0.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+click>=8.0.0
+uvloop>=0.17.0  # Unix only, faster event loop
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Database
+sqlalchemy>=2.0.0
+alembic>=1.10.0
+asyncpg>=0.28.0  # PostgreSQL async driver
+aiosqlite>=0.19.0  # SQLite async driver
+
+# Caching
+redis>=4.5.0
+aioredis>=2.0.0
+
+# HTTP clients and APIs
+httpx>=0.24.0
+requests>=2.30.0
+
+# Serialization
+pyyaml>=6.0
+orjson>=3.8.0  # Fast JSON library
+
+# Testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+factory-boy>=3.2.0
+httpx[testing]>=0.24.0
+
+# Monitoring and observability  
+prometheus-client>=0.16.0
+structlog>=23.0.0
+sentry-sdk>=1.20.0
+
+# Content generation and processing
+openai>=1.0.0
+pillow>=9.5.0
+moviepy>=1.0.3
+python-magic>=0.4.27
+
+# Email marketing
+sendgrid>=6.10.0
+mailchimp3>=3.0.21
+
+# Social media APIs
+google-api-python-client>=2.80.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.0.0
+
+# Scheduling and async tasks
+celery>=5.2.0
+redis>=4.5.0  # For Celery broker
+
+# Development tools
+black>=23.0.0
+isort>=5.12.0
+flake8>=6.0.0
+mypy>=1.0.0
+pre-commit>=3.0.0
+
+# Documentation
+mkdocs>=1.4.0
+mkdocs-material>=9.0.0
+mkdocstrings[python]>=0.20.0
+
+# Deployment
+gunicorn>=20.1.0
+docker>=6.0.0

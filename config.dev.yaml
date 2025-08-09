@@ -1,0 +1,82 @@
+# Mercenary Growth Operator - Development Configuration
+# This file provides a complete example configuration for development environments
+
+# Application Settings
+environment: development
+debug: true
+secret_key: dev-secret-key-change-in-production
+
+# API Configuration
+api:
+  # TikTok API Configuration
+  tiktok_app_id: ""
+  tiktok_app_secret: ""
+  tiktok_access_token: ""
+  
+  # YouTube API Configuration
+  youtube_api_key: ""
+  youtube_client_id: ""
+  youtube_client_secret: ""
+  
+  # Email Marketing APIs
+  email_api_key: ""
+  email_sender: "noreply@example.com"
+  
+  # OpenAI API for content generation
+  openai_api_key: ""
+
+# Database Configuration
+database:
+  url: "sqlite:///growth_operator_dev.db"
+  pool_size: 5
+  max_overflow: 10
+  echo: true  # Enable SQL logging in development
+
+# Redis Configuration (for caching and background tasks)
+redis:
+  host: "localhost"
+  port: 6379
+  password: ""
+  db: 1  # Use different DB than production
+
+# Logging Configuration
+logging:
+  level: "DEBUG"
+  format: "standard"  # Use human-readable format in development
+  file: "logs/growth_operator_dev.log"
+  max_file_size: 5242880  # 5MB (smaller for dev)
+  backup_count: 3
+
+# Growth Operator Settings
+growth:
+  daily_revenue_target: 100.0  # Lower target for development
+  monthly_customer_growth_rate: 0.10
+  target_conversion_rate: 0.02
+  max_ab_tests_concurrent: 3  # Fewer concurrent tests in dev
+  content_batch_size: 5  # Smaller batches for testing
+  automation_enabled: false  # Disable automation in development
+
+# Development-specific settings
+development:
+  # Enable mock data generation
+  generate_mock_data: true
+  
+  # Use test mode for external APIs
+  test_mode: true
+  
+  # Faster intervals for testing
+  collection_interval: 60  # 1 minute instead of 5 minutes
+  
+  # Enable detailed request logging
+  log_requests: true
+  
+  # Smaller rate limits for testing
+  rate_limit:
+    enabled: true
+    requests_per_minute: 30
+  
+  # Development database seeding
+  seed_data:
+    create_sample_campaigns: true
+    create_sample_content: true
+    create_sample_tests: true
